@@ -62,20 +62,22 @@ const ANCESTORS = [
   "Kỵ",
   "Sơ",
   "Tiệm",
-  "Tiểu",
-  "Di",
-  "Diễn",
+  "Tổ",
+  "Cao tổ",
+  "Thủy tổ",
+  "Viễn tổ",
 ];
 const DESCENDANTS = [
   "",
   "Con",
   "Cháu",
   "Chắt",
-  "Chít",
   "Chút",
-  "Chét",
-  "Chót",
-  "Chẹt",
+  "Chít",
+  "Huyền tôn",
+  "Lai tôn",
+  "Vẫn tôn",
+  "Vân tôn",
 ];
 
 /**
