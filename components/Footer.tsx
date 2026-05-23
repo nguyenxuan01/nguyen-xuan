@@ -14,7 +14,7 @@ export default function Footer({
       <div className="max-w-7xl mx-auto px-4">
         {showDisclaimer && (
           <p className="mb-4 text-xs tracking-wide bg-amber-50 inline-block px-3 py-1 rounded-full text-amber-800/80 border border-amber-200/50">
-            Nội dung có thể thiếu sót. Vui lòng đóng góp để gia phả chính xác
+            Nội dung có thể thiếu sót. Vui lòng liên hệ người viết phả để gia phả chính xác
             hơn.
           </p>
         )}
