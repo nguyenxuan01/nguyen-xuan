@@ -50,6 +50,7 @@ export default async function LineagePage() {
                   Dùng thuật toán BFS từ các tổ tiên gốc (người chưa có thông
                   tin bố/mẹ trong hệ thống). Tổ tiên = Đời 1, con = Đời 2, cháu
                   = Đời 3... Con dâu/rể kế thừa đời của người bạn đời.
+                    <strong className="text-stone-700">*** Không sử dụng tính năng này! nó có thế gây sáo trộn vị trí giữa các Anh/Em trong các gia đình</strong>
                 </p>
               </div>
             </div>
